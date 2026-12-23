@@ -1,0 +1,28 @@
+:root { --bg: #f3f6f4; --card: #fff; --ink: #12211b; --soft: #55665e; --line: #dfe7e3; --green: #047857; --on-green: #fff; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0d1412; --card: #18211e; --ink: #edf4f1; --soft: #a3b3ac; --line: #2b3733; --green: #34d399; --on-green: #05281c; }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.45 -apple-system, system-ui, sans-serif; }
+main { max-width: 30rem; margin: 0 auto; padding: max(2.5rem, env(safe-area-inset-top)) 1.25rem max(2rem, env(safe-area-inset-bottom)); }
+h1 { font-size: 1.5rem; }
+p { margin: 0; overflow-wrap: anywhere; }
+#intro { font-size: 1.2rem; }
+#total { font: 700 3.5rem/1.1 ui-rounded, -apple-system, system-ui, sans-serif; margin: 1rem 0 .25rem; font-variant-numeric: tabular-nums; }
+#detail, footer, #more { color: var(--soft); }
+section { display: grid; gap: .625rem; margin: 1.75rem 0; }
+button { min-height: 3.25rem; padding: .75rem 1rem; border: 1px solid var(--line); border-radius: 1rem; background: var(--card); color: var(--ink); font: inherit; font-weight: 600; cursor: pointer; }
+button.main { background: var(--green); border-color: var(--green); color: var(--on-green); }
+button[aria-pressed] { background: var(--card); color: var(--ink); border-color: var(--line); }
+button[aria-pressed="true"] { border: 2px solid var(--green); }
+button:focus-visible, summary:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
+#reply { padding: 1rem; background: var(--card); border-radius: 1.25rem; }
+#reply-text { padding: .25rem 0 .5rem; }
+#status { color: var(--soft); font-size: .9rem; }
+summary { padding: .75rem 0; font-weight: 600; cursor: pointer; }
+ul { list-style: none; margin: 0; padding: 0; }
+li { display: flex; gap: .75rem; padding: .7rem 0; border-top: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+li span:nth-child(2) { margin-left: auto; color: var(--soft); }
+li span:nth-child(3) { min-width: 4.5rem; text-align: right; }
+footer { margin-top: 2rem; font-size: .85rem; }
