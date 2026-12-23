@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<title>Ardoise de recharge</title>
+<link rel="stylesheet" href="ardoise.css">
+</head>
+<body>
+<main id="ardoise" hidden>
+  <p id="intro"></p>
+  <p id="total"></p>
+  <p id="detail"></p>
+  <section id="answers" aria-label="Votre réponse">
+    <button type="button" data-answer="offert" class="main">C’est offert</button>
+    <button type="button" data-answer="regle">C’est déjà réglé</button>
+    <button type="button" data-answer="prochaine">On verra à la prochaine</button>
+  </section>
+  <section id="reply" hidden aria-live="polite">
+    <p id="reply-text"></p>
+    <button type="button" id="send" class="main">Envoyer ma réponse</button>
+    <button type="button" id="copy">Copier le texte</button>
+    <p id="status" role="status"></p>
+  </section>
+  <details>
+    <summary>Voir chaque recharge</summary>
+    <ul id="lines"></ul>
+    <p id="more" hidden></p>
+  </details>
+  <footer>Montants calculés par MerciWatt d’après l’énergie mesurée par la voiture. Rien n’est enregistré : tout est contenu dans le lien.</footer>
+</main>
+<main id="invalid" hidden>
+  <h1>Ce lien est incomplet</h1>
+  <p>Demandez à la personne qui vous l’a envoyé de le partager à nouveau.</p>
+</main>
+<noscript><p>Activez JavaScript pour lire cette ardoise.</p></noscript>
+<script src="ardoise.js" type="module"></script>
+</body>
+</html>
